@@ -1,3 +1,3 @@
 Welcome to the RPi-Incubator wiki!
 
-組み立て方
+[キット説明書](https://github.com/sotakan/RPi-Incubator/wiki/Kit-Instructions-JP)
