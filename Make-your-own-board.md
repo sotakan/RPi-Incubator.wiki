@@ -40,3 +40,11 @@ Cables | Get some Female-Female Jumper Cables.
 Raspberry Pi 0 | And needed components to operate it.
 M2.5 Screws  | Longer than 20mm for maximum results. Also order deez nuts.
 9V 6A DC Power Supply | [This](https://youtu.be/Hq2SlCja3zo)
+
+# Assembly
+
+1. Solder all components on the boards using a lead free solder, and connect all components now. ( the GND side goes up for the DRV8835 Breakout)
+
+2. Flash the latest [Raspbian Image](https://www.raspberrypi.org/downloads/raspbian/) to your micro SD card using your [favorite image flasher](https://etcher.io). And add a blank file called `ssh` to the `boot` file if you wish to use it headless.
+
+3. Power up the RPi with the hat on fully assembled, and run the [installer.sh](https://github.com/sotakan/RPi-Incubator/blob/master/installer.sh) script.
