@@ -17,8 +17,8 @@ D5 | Schottky diodes
 R1,R2 | No.
 R3,R4 | Pick a 0603(1608) size resistor that suits your LED.
 C1,C2 | No.
-RPi Connector | 40 pin (20x2) Female pinheader
-I2C Connectors | 20 Pinheaders
+RPi Connector | 40 pin (20*2) Female pinheader
+I2C Connectors | 20 (4*5) Pinheaders
 DRV8835 Connectors | 7 Female pinheader * 2
 DRV8835 | [Pololu DRV8835 Breakout](https://www.pololu.com/product/2135)
 DC Jack | Get the 3 legged one
@@ -38,13 +38,15 @@ BME280 | Order your choice of BME280 Breadouts.
 16x2 LCD | Order your choice of I2C enabled 16x2 LCD.
 Cables | Get some Female-Female Jumper Cables.
 Raspberry Pi 0 | And needed components to operate it.
-M2.5 Screws  | Longer than 20mm for maximum results. Also order deez nuts.
+M2.5 Screws  | Longer than 20mm for maximum results. Also order deez nuts to secure it too.
 9V 6A DC Power Supply | [This](https://youtu.be/Hq2SlCja3zo)
 
 # Assembly
 
 1. Solder all components on the boards using a lead free solder, and connect all components now. ( the GND side goes up for the DRV8835 Breakout)
 
-2. Flash the latest [Raspbian Image](https://www.raspberrypi.org/downloads/raspbian/) to your micro SD card using your [favorite image flasher](https://etcher.io). And add a blank file called `ssh` to the `boot` file if you wish to use it headless.
+2. Flash the latest [Raspbian Image](https://www.raspberrypi.org/downloads/raspbian/) to your micro SD card using your [favorite image flasher](https://etcher.io). And add a blank file called `ssh` to the `boot` partition if you wish to use it headless.
 
 3. Power up the RPi with the hat on fully assembled, and run the [installer.sh](https://github.com/sotakan/RPi-Incubator/blob/master/installer.sh) script.
+
+4. Add 'exec.sh' to your crontab to at '@reboot'
