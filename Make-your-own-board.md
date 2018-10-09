@@ -17,7 +17,7 @@ D5 | Schottky diodes
 R1,R2 | No.
 R3,R4 | Pick a 0603(1608) size resistor that suits your LED.
 C1,C2 | No.
-RPi Connector | 40 pin (20*2) Female pinheader
+RPi Connector | 40 pin (20*2) Stackable pinheader
 I2C Connectors | 20 (4*5) Pinheaders
 DRV8835 Connectors | 7 Female pinheader * 2
 DRV8835 | [Pololu DRV8835 Breakout](https://www.pololu.com/product/2135)
