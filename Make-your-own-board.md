@@ -28,7 +28,7 @@ DC Jack | Get the 3 legged one
 Number/Name | Component
 --- | ---
 R3-R5 | 10W Cement Resistor
-J1 | 2.54mm Screw Terminal OR just use a pinhead.
+J1 | 2.54mm Screw Terminal
 
 ### Misc.
 
@@ -37,6 +37,7 @@ Number/Name | Component
 BME280 | Order your choice of BME280 Breadouts.
 16x2 LCD | Order your choice of I2C enabled 16x2 LCD.
 Cables | Get some Female-Female Jumper Cables.
+Cables (AWG12 or below) | To connect the main pcb and the heaters.
 Raspberry Pi 0 | And needed components to operate it.
 M2.5 Screws  | Longer than 20mm for maximum results. Also order deez nuts to secure it too.
 9V 6A DC Power Supply | [This](https://youtu.be/Hq2SlCja3zo)
