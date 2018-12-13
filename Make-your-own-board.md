@@ -48,8 +48,6 @@ M2.5 Screws  | Longer than 20mm for maximum results. Also order deez nuts to sec
 
 2. Flash the latest [Raspbian Image](https://www.raspberrypi.org/downloads/raspbian/) to your micro SD card using your [favorite image flasher](https://etcher.io). And add a blank file called `ssh` to the `boot` partition if you wish to use it headless.
 
-2.5 Check [ce8006335f9d509b2710fb64b2bbbf79b814cba9](https://github.com/sotakan/RPi-Incubator/commit/ce8006335f9d509b2710fb64b2bbbf79b814cba9#diff-da640c921a3291b2d021a89fcea53e61) out
-
 3. Power up the RPi with the hat on fully assembled, and run the [installer.sh](https://github.com/sotakan/RPi-Incubator/blob/master/installer.sh) script.
 
 4. Add 'exec.sh' to your crontab to at '@reboot'
