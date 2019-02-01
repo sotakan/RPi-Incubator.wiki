@@ -12,11 +12,11 @@ Number/Name | Component
 S1,S2 | 6mm Tactile Button
 J2,J3,J4 | 3.5mm Screw Terminal
 D1,D2 | Your choice of 0603(1608) size LED
-D3,D4 | No.
+D3,D4 | Not required
 D5 | Schottky diodes
-R1,R2 | No.
+R1,R2 | Not required
 R3,R4 | Pick a 0603(1608) size resistor that suits your LED.
-C1,C2 | No.
+C1,C2 | Not required
 RPi Connector | 40 pin (20*2) Stackable pinheader
 I2C Connectors | 20 (4*5) Pinheaders
 DRV8835 Connectors | 7 Female pinheader * 2
@@ -40,7 +40,7 @@ Cables | Get some Female-Female Jumper Cables.
 Cables (AWG12 or below) | To connect the main pcb and the heaters.
 Raspberry Pi 0 | And needed components to operate it.
 M2.5 Screws  | Longer than 20mm for maximum results. Also order deez nuts to secure it too.
-9V 6A DC Power Supply | [This](https://youtu.be/Hq2SlCja3zo)
+9V 6A DC Power Supply | [This](https://youtu.be/dQw4w9WgXcQ)
 
 # Assembly
 
@@ -51,3 +51,7 @@ M2.5 Screws  | Longer than 20mm for maximum results. Also order deez nuts to sec
 3. Power up the RPi with the hat on fully assembled, and run the [installer.sh](https://github.com/sotakan/RPi-Incubator/blob/master/installer.sh) script.
 
 4. Add 'exec.sh' to your crontab to at '@reboot'
+
+## Notes
+
+- BOUT is not useable (for now)
