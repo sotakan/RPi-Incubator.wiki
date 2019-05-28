@@ -34,7 +34,7 @@ J1 | 2.54mm Screw Terminal
 
 Number/Name | Component
 --- | ---
-BME280 | Order your choice of BME280 Breadouts.
+BME280 | Order your choice of BME280 Breakouts.
 16x2 LCD | Order your choice of I2C enabled 16x2 LCD.
 Cables | Get some Female-Female Jumper Cables.
 Cables (AWG12 or below) | To connect the main pcb and the heaters.
