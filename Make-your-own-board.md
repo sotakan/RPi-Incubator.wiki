@@ -54,4 +54,4 @@ M2.5 Screws  | Longer than 20mm for maximum results. Also order deez nuts to sec
 
 ## Notes
 
-- BOUT is not useable (for now)
+- BOUT is not usable on the v0.1 PCB design 
